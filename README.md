@@ -18,4 +18,4 @@ A high-performance, responsive school dashboard designed for a seamless administ
 - Google Fonts (Inter)
 
 ### 🔗 Live Demo
-[Yahan apna GitHub Pages ka link paste karein]
+[https://github.com/Armaurya563]
